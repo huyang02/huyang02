@@ -8,13 +8,27 @@ most of what i make starts as a personal annoyance. a letter i wanted to send th
 
 ## things i've built
 
+<img src="./ill-letter.svg" width="300" alt="an envelope" />
+
 **[handwritten letter](https://github.com/huyang02/handwritten-letter)** — encrypted handwritten letters that burn after reading. live at [snap.young04.top](https://snap.young04.top).
+
+<img src="./letter.png" width="520" alt="handwritten letter" />
+
+<img src="./ill-shield.svg" width="300" alt="a shield with a patrol route" />
 
 **campusguard** — my graduation project: a campus safety patrol mini-program. patrol tasks and hazard work orders are separate on purpose; a work order only closes after re-inspection passes. spring boot, mybatis, mysql, redis.
 
+<img src="./ill-leaf.svg" width="300" alt="a leaf" />
+
 **[green energy gathering](https://github.com/huyang02/green-energy-gathering)** — an erp system for a recycling company, built on jshERP with a lot of secondary development. vue, spring boot.
 
+<img src="./ill-home.svg" width="300" alt="a house" />
+
 **[me, refactored](https://github.com/huyang02/me-refactor)** — my personal homepage, rebuilt more times than i can count. live at [young04.top](https://young04.top).
+
+<img src="./home.png" width="520" alt="my homepage" />
+
+<img src="./ill-pocket.svg" width="300" alt="a pocket" />
 
 **[doraemon's pocket](https://github.com/huyang02/doraemon-pocket)** — a little ai gadget for my friends, deployed and whitelisted to six people. some projects are just for fun. live at [doraemon.young04.top](https://doraemon.young04.top).
 
