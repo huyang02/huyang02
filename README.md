@@ -16,7 +16,9 @@ most of what i make starts as a personal annoyance. a letter i wanted to send th
 
 **[me, refactored](https://github.com/huyang02/me-refactor)** — my personal homepage, rebuilt more times than i can count. live at [young04.top](https://young04.top).
 
-**[doraemon's pocket](https://doraemon.young04.top)** — a little ai gadget for my friends, deployed and whitelisted to six people. some projects are just for fun.
+**[doraemon's pocket](https://github.com/huyang02/doraemon-pocket)** — a little ai gadget for my friends, deployed and whitelisted to six people. some projects are just for fun. live at [doraemon.young04.top](https://doraemon.young04.top).
+
+<img src="./doraemon.png" width="520" alt="doraemon's pocket" />
 
 ## how i work
 
