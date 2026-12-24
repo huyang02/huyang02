@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="220" viewBox="0 0 720 220" fill="none" stroke="#888" stroke-width="1.6" stroke-linecap="round">
+<style>
+.shark{animation:swim 6s ease-in-out infinite}
+@keyframes swim{0%,100%{transform:translate(0,0)}50%{transform:translate(14px,-8px)}}
+.wave{animation:drift 4s linear infinite}
+.wave2{animation:drift 6s linear infinite reverse}
+@keyframes drift{to{stroke-dashoffset:-44}}
+.bubble{animation:rise 5s ease-in infinite;opacity:0}
+.b2{animation-delay:1.6s}.b3{animation-delay:3.1s}
+@keyframes rise{0%{transform:translateY(0);opacity:0}25%{opacity:.7}100%{transform:translateY(-46px);opacity:0}}
+</style>
+<g class="shark">
+<path d="M80 130 C180 60, 320 55, 430 105 C500 137, 570 130, 640 95"/>
+<path d="M80 130 C170 175, 330 185, 450 150 C530 127, 590 118, 640 95"/>
+<path d="M640 95 L675 60 M640 95 L680 125"/>
+<circle cx="150" cy="118" r="3" fill="#888"/>
+<path d="M300 82 C320 55, 350 48, 375 58 C355 72, 330 82, 300 82Z"/>
+</g>
+<circle class="bubble" cx="120" cy="105" r="4"/>
+<circle class="bubble b2" cx="98" cy="112" r="3"/>
+<circle class="bubble b3" cx="140" cy="98" r="2.5"/>
+<path class="wave" d="M60 192 q20-12 40 0 q20 12 40 0 q20-12 40 0 q20 12 40 0" stroke-dasharray="2 9"/>
+<path class="wave2" d="M460 198 q20-12 40 0 q20 12 40 0 q20-12 40 0 q20 12 40 0" stroke-dasharray="2 9"/>
+</svg>
