@@ -2,7 +2,7 @@
 
 <img src="./line.svg" width="640" alt="a shark drawn in one line" />
 
-i'm a software engineering student in zhenjiang, china. i like building small things that actually get used — by me, by my friends, by whoever finds them.
+i'm a software engineering student in china. i like building small things that actually get used — by me, by my friends, by whoever finds them.
 
 most of what i make starts as a personal annoyance. a letter i wanted to send that should disappear after reading. a patrol route at school that lived on paper. notes that needed to sync between my phone and my server. then i build it, deploy it on my own little servers, and keep it running.
 
@@ -16,7 +16,7 @@ most of what i make starts as a personal annoyance. a letter i wanted to send th
 
 **[me, refactored](https://github.com/huyang02/me-refactor)** — my personal homepage, rebuilt more times than i can count. live at [young04.top](https://young04.top).
 
-**doraemon's pocket** — a little ai gadget for my friends, deployed and whitelisted to six people. some projects are just for fun.
+**[doraemon's pocket](https://doraemon.young04.top)** — a little ai gadget for my friends, deployed and whitelisted to six people. some projects are just for fun.
 
 ## how i work
 
